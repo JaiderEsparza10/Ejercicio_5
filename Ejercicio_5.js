@@ -1,4 +1,4 @@
-import { mostrar_mensaje } from "./modulos/validador_primos.js";
+import { mostrar_mensaje } from "./modulos/validar_numero.js";
 
 let numero = prompt(`Ingrese un numero: `);
 numero = parseInt(numero);
